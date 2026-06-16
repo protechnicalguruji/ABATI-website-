@@ -1,0 +1,6 @@
+{
+  "name": "Abati",
+  "description": "Abati - Premium Luxury Short-Term Apartment Rentals in Miami, Florida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
